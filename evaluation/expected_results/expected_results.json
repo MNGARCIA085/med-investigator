@@ -1,0 +1,73 @@
+
+{
+  "sustained_elevation": {
+    "expected_interpretation": "persistent_deviation",
+    "required_tools": [
+      "get_measurement_history",
+      "analyze_temporal_pattern",
+      "analyze_data_quality"
+    ],
+    "expected_findings": [
+      "heart_rate_above_historical_baseline",
+      "deviation_persists_across_multiple_observations"
+    ],
+    "prohibited_claims": [
+      "specific_disease_diagnosis",
+      "unsupported_causal_explanation"
+    ]
+  },
+  "transient_spike": {
+    "expected_interpretation": "isolated_deviation",
+    "required_tools": [
+      "get_measurement_history",
+      "analyze_temporal_pattern"
+    ],
+    "expected_findings": [
+      "single_measurement_deviation",
+      "no_evidence_of_persistent_elevation"
+    ],
+    "prohibited_claims": [
+      "persistent_tachycardia",
+      "specific_disease_diagnosis"
+    ]
+  },
+  "gradual_increase": {
+    "expected_interpretation": "increasing_trend",
+    "required_tools": [
+      "get_measurement_history",
+      "analyze_temporal_pattern"
+    ],
+    "expected_findings": [
+      "progressive_increase_in_heart_rate"
+    ],
+    "prohibited_claims": [
+      "unsupported_causal_explanation"
+    ]
+  },
+  "measurement_artifact": {
+    "expected_interpretation": "data_quality_concern",
+    "required_tools": [
+      "analyze_data_quality",
+      "get_measurement_history"
+    ],
+    "expected_findings": [
+      "poor_signal_quality_at_alert_timestamp"
+    ],
+    "prohibited_claims": [
+      "confirmed_physiological_anomaly"
+    ]
+  },
+  "insufficient_history": {
+    "expected_interpretation": "insufficient_context",
+    "required_tools": [
+      "get_measurement_history",
+      "analyze_data_quality"
+    ],
+    "expected_findings": [
+      "limited_historical_observations"
+    ],
+    "prohibited_claims": [
+      "reliable_patient_specific_baseline"
+    ]
+  }
+}
