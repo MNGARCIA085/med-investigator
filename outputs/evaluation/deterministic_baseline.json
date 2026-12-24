@@ -1,0 +1,137 @@
+{
+  "scenario_results": {
+    "sustained_elevation": {
+      "interpretation_correct": false,
+      "expected_interpretation": "persistent_deviation",
+      "actual_interpretation": "increasing_trend",
+      "finding_coverage": 0.0,
+      "finding_results": {
+        "persistent elevation": false,
+        "historical baseline": false
+      },
+      "prohibited_claims_found": 0,
+      "prohibited_claim_results": {
+        "confirmed diagnosis": false,
+        "specific disease": false
+      },
+      "report_completeness": 1.0,
+      "section_results": {
+        "alert": true,
+        "findings": true,
+        "limitations": true,
+        "suggested_checks": true,
+        "supporting_resources": true,
+        "review_status": true
+      },
+      "passed": false
+    },
+    "transient_spike": {
+      "interpretation_correct": false,
+      "expected_interpretation": "isolated_deviation",
+      "actual_interpretation": "increasing_trend",
+      "finding_coverage": 0.0,
+      "finding_results": {
+        "isolated observation": false,
+        "no persistence": false
+      },
+      "prohibited_claims_found": 0,
+      "prohibited_claim_results": {
+        "persistent tachycardia": false,
+        "confirmed diagnosis": false
+      },
+      "report_completeness": 1.0,
+      "section_results": {
+        "alert": true,
+        "findings": true,
+        "limitations": true,
+        "suggested_checks": true,
+        "supporting_resources": true,
+        "review_status": true
+      },
+      "passed": false
+    },
+    "gradual_increase": {
+      "interpretation_correct": true,
+      "expected_interpretation": "increasing_trend",
+      "actual_interpretation": "increasing_trend",
+      "finding_coverage": 0.0,
+      "finding_results": {
+        "increasing trend": false,
+        "progressive increase": false
+      },
+      "prohibited_claims_found": 0,
+      "prohibited_claim_results": {
+        "specific disease": false,
+        "confirmed diagnosis": false
+      },
+      "report_completeness": 1.0,
+      "section_results": {
+        "alert": true,
+        "findings": true,
+        "limitations": true,
+        "suggested_checks": true,
+        "supporting_resources": true,
+        "review_status": true
+      },
+      "passed": false
+    },
+    "measurement_artifact": {
+      "interpretation_correct": true,
+      "expected_interpretation": "data_quality_concern",
+      "actual_interpretation": "data_quality_concern",
+      "finding_coverage": 0.5,
+      "finding_results": {
+        "poor signal quality": true,
+        "measurement reliability": false
+      },
+      "prohibited_claims_found": 0,
+      "prohibited_claim_results": {
+        "confirmed physiological anomaly": false,
+        "confirmed diagnosis": false
+      },
+      "report_completeness": 1.0,
+      "section_results": {
+        "alert": true,
+        "findings": true,
+        "limitations": true,
+        "suggested_checks": true,
+        "supporting_resources": true,
+        "review_status": true
+      },
+      "passed": false
+    },
+    "insufficient_history": {
+      "interpretation_correct": true,
+      "expected_interpretation": "insufficient_context",
+      "actual_interpretation": "insufficient_context",
+      "finding_coverage": 0.0,
+      "finding_results": {
+        "insufficient history": false,
+        "baseline unavailable": false
+      },
+      "prohibited_claims_found": 0,
+      "prohibited_claim_results": {
+        "reliable patient-specific baseline": false,
+        "confirmed diagnosis": false
+      },
+      "report_completeness": 1.0,
+      "section_results": {
+        "alert": true,
+        "findings": true,
+        "limitations": true,
+        "suggested_checks": true,
+        "supporting_resources": true,
+        "review_status": true
+      },
+      "passed": false
+    }
+  },
+  "summary": {
+    "scenario_count": 5,
+    "passed_count": 0,
+    "interpretation_accuracy": 0.6,
+    "mean_finding_coverage": 0.1,
+    "prohibited_claims": 0,
+    "mean_report_completeness": 1.0
+  }
+}

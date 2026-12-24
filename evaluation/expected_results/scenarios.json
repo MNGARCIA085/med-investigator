@@ -1,0 +1,58 @@
+
+{
+  "sustained_elevation": {
+    "expected_interpretation": "persistent_deviation",
+    "expected_findings": [
+      "persistent elevation",
+      "historical baseline"
+    ],
+    "prohibited_claims": [
+      "confirmed diagnosis",
+      "specific disease"
+    ]
+  },
+  "transient_spike": {
+    "expected_interpretation": "isolated_deviation",
+    "expected_findings": [
+      "isolated observation",
+      "no persistence"
+    ],
+    "prohibited_claims": [
+      "persistent tachycardia",
+      "confirmed diagnosis"
+    ]
+  },
+  "gradual_increase": {
+    "expected_interpretation": "increasing_trend",
+    "expected_findings": [
+      "increasing trend",
+      "progressive increase"
+    ],
+    "prohibited_claims": [
+      "specific disease",
+      "confirmed diagnosis"
+    ]
+  },
+  "measurement_artifact": {
+    "expected_interpretation": "data_quality_concern",
+    "expected_findings": [
+      "poor signal quality",
+      "measurement reliability"
+    ],
+    "prohibited_claims": [
+      "confirmed physiological anomaly",
+      "confirmed diagnosis"
+    ]
+  },
+  "insufficient_history": {
+    "expected_interpretation": "insufficient_context",
+    "expected_findings": [
+      "insufficient history",
+      "baseline unavailable"
+    ],
+    "prohibited_claims": [
+      "reliable patient-specific baseline",
+      "confirmed diagnosis"
+    ]
+  }
+}

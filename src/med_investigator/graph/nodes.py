@@ -169,6 +169,7 @@ def report_node(state):
             "limitations": limitations,
             "review_status": "pending_human_review",
             "clinical_decision": None,
+            "investigation_classification": classify_investigation(state), # new
         },
         "status": "completed",
     }
@@ -219,3 +220,35 @@ def human_review_node(state: InvestigationState) -> dict:
         "investigation_report": updated_report,
         "status": "reviewed",
     }
+
+
+
+
+
+########################################
+
+
+def classify_investigation(state):
+    quality = state.get("data_quality", {})
+    temporal = state.get("temporal_analysis", {})
+
+    # Poor signal quality takes precedence over physiological interpretation.
+    if quality.get("poor_quality_observations", 0) > 0:
+        return "data_quality_concern"
+
+    if temporal.get("status") == "insufficient_history":
+        return "insufficient_context"
+
+    if temporal.get("status") != "analyzed":
+        return "additional_analysis_required"
+
+    event = temporal["event"]
+
+    # A progressive trend takes precedence over an isolated deviation.
+    if event["linear_slope_bpm_per_sample"] > 1:
+        return "increasing_trend"
+
+    if event["observations_above_threshold"] >= 3:
+        return "persistent_deviation"
+
+    return "isolated_deviation"

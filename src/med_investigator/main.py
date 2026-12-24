@@ -112,3 +112,19 @@ print(build_graph().get_graph().draw_mermaid())
 
 
 """
+
+
+
+"""
+Test all 5 scenarios
+
+
+
+for scenario in sustained_elevation transient_spike gradual_increase measurement_artifact insufficient_history; do
+    echo "======================================"
+    echo "SCENARIO: $scenario"
+    python -m med_investigator.main --scenario "$scenario"
+done
+
+
+"""
